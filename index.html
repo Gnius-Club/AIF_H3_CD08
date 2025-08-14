@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciudadanía Digital 8: Hierro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <h1><span class="book-icon">🧑‍💻</span> <strong>Ciudadanía Digital Misión 8:Hierro</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">👁️</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+                <li><a href="#activity-4">4</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Sesión Gnius</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el facilitador.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Diseñar, ejecutar y evaluar un proyecto digital que aborde una problemática real desde una perspectiva ética, colaborativa y transformadora.</li>
+                                        <li>Investigar contextualmente la problemática: causas, impacto y posibles soluciones.</li>
+                                        <li>Diseñar una intervención digital concreta (campaña, comunidad, toolkit, etc.).</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">Recuerdo Relámpago</strong></li>
+                                        <li><strong class="tactic-highlight">Conexión Ada</strong></li>
+                                        <li><strong class="tactic-highlight">Challenge Express</strong></li>
+                                        <li><strong class="tactic-highlight">Desafío Express</strong></li>
+                                        <li><strong class="tactic-highlight">Ticket de Salida/Tweet de Aprendizaje</strong></li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>Sprint de investigación contextual que identifica 2-3 causas raíz y 2-3 impactos reales del problema elegido.</li>
+                                        <li>Prototipo V1 de baja fidelidad (en Canva o libreta) de una intervención digital que responda a la investigación.</li>
+                                        <li>"Tweet de Aprendizaje" individual con un principio personal sobre diseño informado.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Conexión a internet estable.</li>
+                                        <li>Chat de "Ada" activo y funcionando.</li>
+                                        <li>Presentación de diapositivas.</li>
+                                        <li>Acceso a herramientas de prototipado (Canva, etc.).</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Revisión de Misión (Interna):</strong>
+                                            <ul>
+                                                <li>Verificar conexión a internet.</li>
+                                                <li>Asegurar disponibilidad y carga de los dispositivos físicos (ej. tabletas, ordenadores).</li>
+                                                <li>Tener la presentación de diapositivas lista y en orden.</li>
+                                                <li>Probar el chat "Ada" para asegurar su operatividad.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Familiarización:</strong> Revisar el flujo de la sesión, los diálogos sugeridos y los tiempos de cada actividad.</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: Recuerdo Relámpago ⏰ 5 minutos</h2>
+                <p>Activar el pensamiento analítico al conectar la problemática diseñada con su solución conceptual de la misión anterior.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Recuerdo Relámpago ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 2. Recuerdo Relámpago: ¿Cuál sobra?</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Vamos a empezar con una prueba de coherencia estratégica. En pantalla tienen el problema que un equipo eligió la clase pasada:'El uso de cuentas anónimas en Instagram para ataques coordinados'. Ahora, les presentamos cuatro posibles soluciones conceptuales. Tres son estratégicamente coherentes, una no ataca la raíz del problema. Las soluciones son:1. Un kit de herramientas de seguridad, 2. Una campaña de contranarrativas, 3. Una petición para prohibir Instagram, 4. Una comunidad de apoyo.¿Qué dices y por qué?</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Recuerdo Relámpago ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 3. Conexión con la nueva misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Exacto, la 3 sobra. Prohibir la plataforma es irrealista y no resuelve el comportamiento. En la misión pasada, fueron los estrategas que definieron el 'qué' y el 'porqué'. Hoy, se convierten en los investigadores y diseñadores. Pero antes de construir, deben entender a fondo el terreno. Bienvenidos a la fase de investigación y prototipado".</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: Conexión Ada ⏰ 20 minutos</h2>
+                <p>Fomentar una interacción autónoma y reflexiva con la plataforma, siguiendo el protocolo de comunicación.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Conexión Ada ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 4. Conexión Ada: Misión Hierro.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Conéctense. Inicien saludando a Ada. Cuando les solicitan qué misión van a desbloquear, la clave es:Misión Hierro. 🛠️ Ada les proporcionará un arsenal de frameworks de diseño y, más importante, de investigación contextual. Les enseñará a buscar las causas raíz de un problema antes de saltar a la solución.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Conexión Ada ⏰ 19 minutos</h3>
+                            <p>Revisar diapositiva 5. Temporizador 20 min.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                <h2>⚡ Actividad 3: Challenge Express ⏰ 10 minutos</h2>
+                <p>Presentar el reto de investigar a fondo un problema y luego transformar los hallazgos en un prototipo funcional.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Challenge Express ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 6. Challenge Express: El Taller del Prototipo - De la Investigación a la Realidad.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Una solución sin una investigación profunda es un disparo a ciegas. Hoy, su misión se divide en dos fases críticas. Fase 1: La Investigación. Van a profundizar en las causas y el impacto de su problema. Fase 2: El Prototipado. Van a usar esos hallazgos para construir la primera versión tangible de su intervención. Hoy, su proyecto deja de ser una idea y se convierte en una solución informada.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Challenge Express ⏰ 4 minutos</h3>
+                            <p>Revisar diapositiva 7. Acción: Sprint de Investigación Contextual.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“En sus equipos, tomen una hoja y enfóquense en el problema que definieron la clase pasada. Tienen 4 minutos para un sprint de investigación. Respondan estas dos preguntas: <br>
+                                <ol>
+                                    <li>Causas Raíz: ¿Por qué existe este problema? Vayan más allá de lo obvio. (Ej: para el ciberacoso anónimo, las causas pueden ser la falta de consecuencias, la cultura del 'hate' para ganar atención, o la facilidad para crear cuentas falsas). Anoten 2 o 3 causas.</li> 
+                                    <li>Impacto real: ¿Cómo afecta esto a la audiencia que definieron? Sean específicos. (Ej: 'Genera ansiedad, autocensura, abandono de plataformas, normalización del discurso de odio'). Anoten 2 o 3 impactos concretos.</li>
+                                </ol> 
+                                 Esta investigación es el combustible para su diseño.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Desafío Express ⏰ 4 minutos</h3>
+                            <p>Revisar diapositiva 8. Acción: Construcción del Prototipo V1.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Ahora, usen sus hallazgos para construir. Abran Canva o su libreta. Tienen 4 minutos para crear un prototipo que ataque directamente una de las causas o impactos que encontraron. <br>
+                                <ul>
+                                    <li>Si su problema era la falta de consecuencias: Prototipo de un 'Toolkit para Reportar Eficazmente', mostrando el paso a paso.</li> 
+                                    <li>Si el impacto era la ansiedad: Prototipo un 'Manual de Primeros Auxilios Digitales' con 3 acciones para proteger la salud mental.</li> 
+                                    <li>Si la causa era la desinformación: Prototipen el post clave de una campaña de 'pre-bunking' que enseña a detectar las tácticas.</li>
+                                </ul> 
+                                 <br>El prototipo debe ser una respuesta directa a su investigación.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 4: Desafío Express ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 9. Acción: Test de Relevancia.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Ahora, un test de relevancia. Cada equipo le presentará su prototipo a otro. El equipo que recibe actúa como la audiencia afectada y responde a una pregunta clave:'¿Este prototipo realmente entiende y resuelve una parte de mi problema?'. El objetivo es validar si su diseño está conectado con la realidad que investigan.”</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-4">
+                <h2>⚡ Actividad 4: Ticket de Salida/Tweet de Aprendizaje ⏰ 5 minutos</h2>
+                <p>Destilar el aprendizaje en un principio sobre el valor de la investigación en el diseño.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 10. Ticket de Salida: Principio de Diseño Informado.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Para concluir, vamos a forjar un principio sobre el proceso de creación. Redacten un tweet que capture la lección más importante de la sesión de hoy. <br> 📣Ejemplo del maestro: Diseñar sin investigar es como navegar sin mapa. Puedes tener el mejor barco, pero terminarás en el lugar equivocado. #InvestigaPrimeroDiseñaDespués <br> Ahora ustedes.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 11. Puesta en común.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Compartan su principio con un compañero. Este mindset de 'investigar para crear' es lo que separa las soluciones superficiales de las que generan un impacto profundo".</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Ticket de Salida/Tweet de Aprendizaje ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 12. Cierre de Misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Hoy su proyecto dejó de ser una opinión y se convirtió en una solución informada. Aprendieron que el diseño más brillante nace de la comprensión más profunda del problema. Han completado la fase de prototipado. En la próxima misión, lo presentamos al mundo. Misión completada. ✅"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
